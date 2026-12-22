@@ -433,6 +433,7 @@ document.getElementById('football-play-name').addEventListener('click', () => {
 });
 
 function handleFootballAnswer(letter, btn) {
+  if (btn.classList.contains('correct-flash')) return;   // a double tap must not count twice
   if (letter === footballTarget) {
     btn.classList.add('correct-flash');
     playSuccessChime();
@@ -558,6 +559,7 @@ document.getElementById('puzzle-play-name').addEventListener('click', () => {
 });
 
 function handlePuzzleAnswer(letter, btn) {
+  if (btn.classList.contains('correct-flash')) return;   // a double tap must not count twice
   if (letter === puzzleTarget) {
     btn.classList.add('correct-flash');
     playSuccessChime();
@@ -761,6 +763,7 @@ function sayRobotWord() {
 }
 
 function handleRobotAnswer(word, btn) {
+  if (btn.classList.contains('correct-flash')) return;   // a double tap must not count twice
   if (rtBusy) return;
   if (word === rtTarget) {
     btn.classList.add('correct-flash');
@@ -1024,6 +1027,7 @@ function playWhichSequence() {
 }
 
 function handleWhichAnswer(phoneme, btn) {
+  if (btn.classList.contains('correct-flash')) return;   // a double tap must not count twice
   if (wsBusy) return;
   // Play what they picked either way - a wrong choice should let them hear
   // that it isn't the sound, not just be told off.
