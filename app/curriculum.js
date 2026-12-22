@@ -23,7 +23,7 @@
 // Scheme: Essential Letters and Sounds (ELS), confirmed 5.9.26 from a
 // published ELS handbook.
 // Their term for the non-decodable words is "harder to read and spell"
-// (`hrs` below), not "tricky words" — worth matching what his teacher says.
+// (`hrs` below), not "tricky words" — worth matching what teachers say.
 
 const CURRICULUM = {
   scheme: 'Essential Letters and Sounds (ELS)',
